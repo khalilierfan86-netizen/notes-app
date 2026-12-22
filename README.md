@@ -18,6 +18,14 @@ A simple and clean **Notes Application** built with **Python & PySide6**.
 * PySide6
 * JSON
 
+## Installation
+
+```bash
+git clone https://github.com/khalilierfan86-netizen/notes-app.git
+cd notes-app
+pip install -r requirements.txt
+```
+
 ## Run
 
 ```bash
